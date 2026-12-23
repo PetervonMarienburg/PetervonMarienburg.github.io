@@ -1,23 +1,26 @@
 ---
+layout: article
 title: "Statuty Zakonu Krzyżackiego"
 subtitle: "Przekład polski z rękopisu toruńskiego Rps 5/I"
 date: 2026-12-23
 section: skryptorium
 category: "Teksty źródłowe"
 permalink: /artykuly/statuty-zakonu-krzyzackiego/
-abstract: "Co szatny miał zrobić z odzieżą, którą bracia oddawali po zimie? Odpowiedź znajdziemy w Zwyczajach. Udostępniam polski przekład Statutów z rękopisu toruńskiego wraz z przypisami i dodatkiem porównawczym."
+abstract: "Co szatny miał zrobić z odzieżą, którą bracia oddawali po zimie? Odpowiedź znajdziemy w Zwyczajach. Polski przekład Statutów z rękopisu toruńskiego z przypisami i dodatkiem porównawczym."
 ---
-
-**[Pobierz Statuty Zakonu Krzyżackiego (PDF, 64 strony)](/assets/pdf/statuty-rps-5-i.pdf)**
-
-Co działo się ze starą odzieżą, którą bracia oddawali szatnemu po zimie? Zgodnie ze *Zwyczajami* miał ją przechować aż do następnej zimy. Dopiero wtedy dzielił ją po równo między komtura i marszałka, którzy przekazywali ją dalej. Szatny mógł też część ubrań oddać potrzebującym i ubogim sługom.
-
-Ten krótki ustęp znajdziecie na [stronie 32 przekładu](/assets/pdf/statuty-rps-5-i.pdf#page=32). Właśnie dla takich szczegółów lubię zaglądać do Statutów. Kiedy próbuję odtworzyć ubiór brata zakonnego, zwykle zaczynam od pytania, co miał na sobie. Tu mogę prześledzić losy jego szaty jeszcze przez rok po tym, jak ją zdjął.
-
-## Jak czytać przekład
-
-Podstawą przekładu jest niemiecki tekst z kart 1r–47r rękopisu Biblioteki Uniwersyteckiej w Toruniu (Rps 5/I) wraz z łacińskim zakończeniem. W pliku znajdziecie *Prolog*, *Regułę*, *Ustawy*, *Zwyczaje* i *Pokłony podczas nabożeństw*. Do poszczególnych części można przejść przez zakładki w czytniku PDF.
-
-Jeśli chcecie porównać przekład ze [skanami rękopisu w KPBC](https://kpbc.umk.pl/dlibra/publication/72877), zajrzyjcie do [przypisów źródłowych](/assets/pdf/statuty-rps-5-i.pdf#page=58). Podaję tam numery kart, a przy wielu z nich również numery obrazów w czytniku biblioteki cyfrowej.
-
-Znak `[…]` wskazuje ubytek lub urwane zdanie, a `[?]` sygnalizuje niepewny odczyt bądź interpretację. Większe uzupełnienia z wydania Maxa Perlbacha trafiły do [dodatku porównawczego](/assets/pdf/statuty-rps-5-i.pdf#page=43). Dzięki temu widać, gdzie kończy się zachowany tekst toruńskiego odpisu.
+<div><p><strong><a href="/artykuly/statuty-zakonu-krzyzackiego/01/">Zacznij od Prologu →</a></strong></p><p>Jeśli interesuje Was los starej odzieży, zajrzyjcie od razu do ustępu <a href="/artykuly/statuty-zakonu-krzyzackiego/12/#s327">„Urząd szatnego”</a>. Numery w nawiasach prowadzą do przypisów na dole każdej strony.</p><h2 id="spis">Spis treści</h2><h3>I. Prolog</h3><div style="margin:.45em 0">01 · <a href="/artykuly/statuty-zakonu-krzyzackiego/01/">Prolog</a></div><h3>II. Reguła</h3><div style="margin:.45em 0">02 · <a href="/artykuly/statuty-zakonu-krzyzackiego/02/">Śluby, szpitale i opieka nad chorymi</a></div><div style="margin:.45em 0">03 · <a href="/artykuly/statuty-zakonu-krzyzackiego/03/">Służba Boża, odzież i obuwie</a></div><div style="margin:.45em 0">04 · <a href="/artykuly/statuty-zakonu-krzyzackiego/04/">Rada, przyjmowanie braci i pokuta</a></div><h3>III. Ustawy</h3><div style="margin:.45em 0">05 · <a href="/artykuly/statuty-zakonu-krzyzackiego/05/">Rozdział wstępny</a></div><div style="margin:.45em 0">06 · <a href="/artykuly/statuty-zakonu-krzyzackiego/06/">Kapituła, pieniądze i urzędy</a></div><div style="margin:.45em 0">07 · <a href="/artykuly/statuty-zakonu-krzyzackiego/07/">Stół konwentu i opieka nad chorymi</a></div><div style="margin:.45em 0">08 · <a href="/artykuly/statuty-zakonu-krzyzackiego/08/">Winy, pokuta i dyscyplina</a></div><h3>IV. Zwyczaje</h3><div style="margin:.45em 0">09 · <a href="/artykuly/statuty-zakonu-krzyzackiego/09/">Śmierć mistrza i wybór następcy</a></div><div style="margin:.45em 0">10 · <a href="/artykuly/statuty-zakonu-krzyzackiego/10/">Rada, skarbiec i zarząd domów</a></div><div style="margin:.45em 0">11 · <a href="/artykuly/statuty-zakonu-krzyzackiego/11/">Marszałek i wielki komtur</a></div><div style="margin:.45em 0">12 · <a href="/artykuly/statuty-zakonu-krzyzackiego/12/">Szatny, odzież i służba domowa</a></div><div style="margin:.45em 0">13 · <a href="/artykuly/statuty-zakonu-krzyzackiego/13/">W drodze i w obozie</a></div><div style="margin:.45em 0">14 · <a href="/artykuly/statuty-zakonu-krzyzackiego/14/">Żywność, chorągiew i wspólnota</a></div><h3>V. Pokłony podczas nabożeństw</h3><div style="margin:.45em 0">15 · <a href="/artykuly/statuty-zakonu-krzyzackiego/15/">Godziny kanoniczne i Msza</a></div><div style="margin:.45em 0">16 · <a href="/artykuly/statuty-zakonu-krzyzackiego/16/">Wielki Post, święta i zakończenie</a></div><h3>A. Dodatek porównawczy</h3><div style="margin:.45em 0">17 · <a href="/artykuly/statuty-zakonu-krzyzackiego/17/">A.1–2. Reguła — modlitwa, posiłki i posty</a></div><div style="margin:.45em 0">18 · <a href="/artykuly/statuty-zakonu-krzyzackiego/18/">A.2. Reguła — od noclegu po radę</a></div><div style="margin:.45em 0">19 · <a href="/artykuly/statuty-zakonu-krzyzackiego/19/">A.3. Ustawy — służba Boża i posłuszeństwo</a></div><div style="margin:.45em 0">20 · <a href="/artykuly/statuty-zakonu-krzyzackiego/20/">A.3. Ustawy — święta i sąd</a></div><div style="margin:.45em 0">21 · <a href="/artykuly/statuty-zakonu-krzyzackiego/21/">A.3. Ustawy — stopnie winy</a></div><div style="margin:.45em 0">22 · <a href="/artykuly/statuty-zakonu-krzyzackiego/22/">A.4. Ustawy — przepisy dodatkowe</a></div><div style="margin:.45em 0">23 · <a href="/artykuly/statuty-zakonu-krzyzackiego/23/">A.5. Zwyczaje — warsztaty i wierzchowce</a></div><h3>B. Objaśnienia</h3><div style="margin:.45em 0">24 · <a href="/artykuly/statuty-zakonu-krzyzackiego/24/">Słowniczek i źródła</a></div><h2>Nota do przekładu</h2><p>Podstawą tej redakcji jest niemiecki tekst Statutów w rękopisie Biblioteki
+Uniwersyteckiej w Toruniu, Rps 5/I, k. 1r–47r (obrazy 9–101 KPBC), oraz
+łacińskie zakończenie z k. 47r. Przekład nie obejmuje redakcji francuskiej
+ani dalszych tekstów kodeksu.</p><p>
+Najpierw odczytywano skany, następnie zestawiano wyniki z dotychczasowym
+przekładem i z wydaniem Maxa Perlbacha. Tam, gdzie tekst rękopisu urywa
+się z powodu ubytku, większe uzupełnienia z wydania przeniesiono do dodatku
+porównawczego. Krótkie uzupełnienia i objaśnienia podano w nawiasach
+kwadratowych oraz opisano w przypisach. Nie jest to wydanie krytyczne.</p><p>
+Znaki: […] — ubytek lub urwane zdanie; [?] — odczyt bądź interpretacja
+niepewna; ⟨ ⟩ — dopisek rękopiśmienny. W części głównej pominięto tekst
+skreślony, znaczące skreślenia odnotowano w przypisach. Czytelnicze tytuły i
+numeracja są redakcyjne; numeracja Reguły nie zawsze odpowiada numeracji
+Perlbacha.</p><p>Numer karty wskazuje stronę pergaminowej karty: r — recto, v — verso.
+Numer obrazu to numer w czytniku KPBC. W przypisach wskazano miejsca, w
+których wybór lekcji wpływa na sens lub sposób cytowania.</p></div>
